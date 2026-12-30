@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ishan Giri | Developer Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080b12;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    position: sticky;
+    top: 0;
+    background: #080b12;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #168cff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #168cff;
+}
+
+section {
+    padding: 90px 10%;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    animation: fadeIn 1.5s ease;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 75px);
+    margin: 15px 0;
+}
+
+.blue {
+    color: #168cff;
+}
+
+.hero p {
+    color: #aaa;
+    font-size: 18px;
+    max-width: 550px;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    width: fit-content;
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: #168cff;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #0065c9;
+    transform: translateY(-4px);
+}
+
+h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    color: #aaa;
+    line-height: 1.8;
+    max-width: 700px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background: #121a28;
+    border: 1px solid #168cff;
+    padding: 15px 25px;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.skill:hover {
+    background: #168cff;
+    transform: translateY(-5px);
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.project {
+    background: #111722;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #202b3c;
+    transition: .3s;
+}
+
+.project:hover {
+    transform: translateY(-7px);
+    border-color: #168cff;
+}
+
+.project p {
+    color: #aaa;
+    margin-top: 12px;
+    line-height: 1.6;
+}
+
+.contact p {
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #05070c;
+    color: #777;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ISHAN.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <p>HELLO, WORLD! 👋</p>
+    <h1>I'm <span class="blue">Ishan Giri</span></h1>
+    <h2>Web Developer & Programmer</h2>
+    <p>
+        I love building websites, exploring technology
+        and turning creative ideas into real projects.
+    </p>
+    <a href="#projects" class="btn">Explore My Work →</a>
+</section>
+
+<section class="about" id="about">
+    <h2>About <span class="blue">Me</span></h2>
+    <p>
+        I'm Ishan Giri, a student and aspiring software developer
+        from Pokhara, Nepal. I'm passionate about programming,
+        web development and technology. My goal is to build
+        useful digital products and become a professional
+        software engineer.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My <span class="blue">Skills</span></h2>
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">C Programming</div>
+        <div class="skill">Python</div>
+        <div class="skill">Git & GitHub</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My <span class="blue">Projects</span></h2>
+    <div class="projects">
+
+        <div class="project">
+            <h3>Personal Portfolio</h3>
+            <p>A personal website showcasing my skills and work.</p>
+        </div>
+
+        <div class="project">
+            <h3>BusinessOR</h3>
+            <p>A digital business management platform concept.</p>
+        </div>
+
+        <div class="project">
+            <h3>Web Projects</h3>
+            <p>Creative websites built using HTML and CSS.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Let's <span class="blue">Connect</span></h2>
+    <p>Have a project or an interesting idea?</p>
+    <p>Let's create something meaningful.</p>
+
+    <a class="btn" href="mailto:your-email@example.com">
+        Email Me
+    </a>
+</section>
+
+<footer>
+    © 2026 Ishan Giri | Built with passion.
+</footer>
+
+</body>
+</html>
